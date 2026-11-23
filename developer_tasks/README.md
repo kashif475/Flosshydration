@@ -30,7 +30,7 @@ Written by the project manager (Claude, claude.ai project "flosshealth") on 2026
 | T-002 | Inquiry alert workflow (build in GHL UI, dev verifies) | Kash builds, dev verifies | High | Built by API as draft (760c18c2); waiting on T-003 test |
 | T-003 | Inquiry form: Organization required, end-to-end test | Kash, dev verifies | High | Ready: Kash makes fields required, then test |
 | T-004 | Clean the draft van booking workflow before publishing | Dev investigates, Kash fixes | High | Fixed by API (draft v8) + NAD+ tag draft; waiting on intake link and Kaitlyn's approval |
-| T-005 | SMS registration (A2P 10DLC) | Kash | High | Ready, start today |
+| T-005 | SMS registration (A2P 10DLC) | Kash | High | Likely done: toll-free number already texting; Kash confirms in Trust Center |
 | T-006 | Trim the GHL API token's permissions | Kash, dev lists scopes | High | Scopes listed (now incl. workflows.write/logs); Kash creates new token |
 | T-007 | DNS plan for floshydration.com (prepare only) | Dev | High | Plan drafted; Kash review, then Kaitlyn OK |
 | T-008 | GA4: create property and wire it up | Kash creates, dev wires | Medium | Ready |
