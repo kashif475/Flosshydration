@@ -1,6 +1,6 @@
 # T-002 Inquiry alert workflow
 Owner: Kash builds in the GHL UI, dev verifies via API | Priority: High | SOW 2.1 "A separate inquiry path ... with its own pipeline and tags" and "pipelines and automations"
-Status: Ready
+Status: Waiting on Kash (guide updated; check the existing "Alert - Inquiry Automation" trigger, then build)
 
 ## Why
 The business inquiry form is live on staging but nothing happens after a submission. Nobody is alerted.
@@ -20,3 +20,8 @@ Save as draft until tested.
 
 ## Done when
 Built, verified, logged. Test happens in T-003.
+
+## Dev notes (2026-11-23)
+- Build guide updated to this spec (docs/ghl-build-guide.md Task 3): the free-text notes line is removed from Kaitlyn's alert; the SMS alert step is marked to add only after A2P approval (T-005); First name, Last name and Organization marked required before building.
+- Possible clash found: Flos already has a **published** workflow "Alert - Inquiry Automation" (fa6cd88a-c4ff-4b34-9fc0-3b1ae9f11afa, v11). The API can't read its trigger (Workflows API not enabled). If it triggers on any form, it would also fire for the new inquiry form. Kash: open it (don't edit) and check its trigger before testing.
+- The workflow does not exist yet (checked by API). Waiting on Kash to build it. Dev will then confirm it exists and is a draft; trigger and steps can't be verified by API.

@@ -1,6 +1,6 @@
 # Developer tasks (tickets)
 
-Written by the project manager (Claude, claude.ai project "flosshealth") on 2026-11-23. One file per ticket. Work them in priority order unless Kash says otherwise.
+Written by the project manager (Claude, claude.ai project "flosshealth") on 2026-11-23. The developer (Claude Code) updates each ticket's Status line and adds dated "Dev notes"; read those for where things stand. One file per ticket. Work them in priority order unless Kash says otherwise.
 
 ## Rules for every ticket
 - Do NOT commit or push unless Kash explicitly says so. Commits are authored as kashif475 <kashif@floshealth.com>, no Co-Authored-By or Claude trailer lines.
@@ -26,13 +26,13 @@ Written by the project manager (Claude, claude.ai project "flosshealth") on 2026
 
 | ID | Title | Owner | Priority | Status |
 | --- | --- | --- | --- | --- |
-| T-001 | Menu ingredients and push the menu/schedule changes | Dev, then Kash pushes | High | In review: waiting for push OK |
-| T-002 | Inquiry alert workflow (build in GHL UI, dev verifies) | Kash builds, dev verifies | High | Ready |
+| T-001 | Menu ingredients and push the menu/schedule changes | Dev, then Kash pushes | High | Done (df94b36) |
+| T-002 | Inquiry alert workflow (build in GHL UI, dev verifies) | Kash builds, dev verifies | High | Waiting on Kash: check existing "Alert - Inquiry Automation" trigger, then build |
 | T-003 | Inquiry form: Organization required, end-to-end test | Kash, dev verifies | High | Ready |
-| T-004 | Clean the draft van booking workflow before publishing | Dev investigates, Kash fixes | High | Ready |
+| T-004 | Clean the draft van booking workflow before publishing | Dev investigates, Kash fixes | High | Partly done: original verified; enrollments and steps need Kash (no Workflows API) |
 | T-005 | SMS registration (A2P 10DLC) | Kash | High | Ready, start today |
-| T-006 | Trim the GHL API token's permissions | Kash, dev lists scopes | High | Ready |
-| T-007 | DNS plan for floshydration.com (prepare only) | Dev | High | Ready |
+| T-006 | Trim the GHL API token's permissions | Kash, dev lists scopes | High | Scopes listed; Kash creates new token |
+| T-007 | DNS plan for floshydration.com (prepare only) | Dev | High | Plan drafted; Kash review, then Kaitlyn OK |
 | T-008 | GA4: create property and wire it up | Kash creates, dev wires | Medium | Ready |
 | T-009 | Consult form rebuild in GHL (SOW 2.2, due early Dec) | Dev specs, Kash builds | Medium | Blocked: needs Gravity Forms export |
 | T-010 | Google Workspace seat report | Kash pulls, dev formats | Medium | Ready |
@@ -40,6 +40,6 @@ Written by the project manager (Claude, claude.ai project "flosshealth") on 2026
 | T-012 | Intake and consent form in GHL | Dev specs, Kash builds | Medium | Blocked: Kaitlyn's questions |
 | T-013 | Stripe setup | Kash with Kaitlyn, dev assists | Medium | Blocked: call with Kaitlyn |
 | T-014 | RingCentral line inventory and cut plan | Kash, dev drafts plan | Low | Blocked: line reassigned to Kash |
-| T-015 | Dropbox to Google Drive map, and tool register | Dev drafts, Kash fills | Low | Ready |
-| T-016 | Real-device testing | Kash, dev fixes | Medium | Ready after T-001 |
+| T-015 | Dropbox to Google Drive map, and tool register | Dev drafts, Kash fills | Low | Register drafted; Dropbox needs folder list |
+| T-016 | Real-device testing | Kash, dev fixes | Medium | Ready for Kash; automated checks need Playwright OK |
 | T-017 | Launch checklist (domain live, badge, links, invoice) | Dev | Low | Later (target Dec 11) |

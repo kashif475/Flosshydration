@@ -109,7 +109,7 @@ Click **Save**. Tell Claude "task 2 done". The form ID is `ZJkksYo8O4jlXE0UfBgA`
 
 This has to be built in the GHL workflow builder, because the Workflows API is not enabled for this sub-account. Everything the workflow points to already exists.
 
-**Before you start:** open the form `Flos Hydration - Business & Event Inquiry` and mark **Organization** as required. The opportunity name uses it, and a required field avoids a blank name.
+**Before you start:** open the form `Flos Hydration - Business & Event Inquiry` and mark **First name**, **Last name** and **Organization** as required. Also open Flos's existing published workflow **Alert - Inquiry Automation** (don't edit it) and check its trigger: if it fires on any form, it will also fire for this form, so tell Claude before testing. The opportunity name uses it, and a required field avoids a blank name.
 
 1. Go to **Automation > Workflows** and click **Create workflow > Start from scratch**.
 2. Rename it at the top: `Flos Hydration - Business Inquiry Alert`.
@@ -139,12 +139,12 @@ This has to be built in the GHL workflow builder, because the Workflows API is n
    Event location: {{contact.event_location_city_or_venue}}
    Estimated date: {{contact.date}}
    Number of guests: {{contact.expected_number_of_guests}}
-   Notes: {{contact.anything_else_we_should_know}}
    Contact record: https://app.gohighlevel.com/v2/location/hPqWvWwFMOH0laKe4Aku/contacts/detail/{{contact.id}}
    ```
 
    - Click **Save action**.
-8. Click **+**, choose **Internal Notification** again for the text alert:
+   The customer's free-text notes are left out on purpose (decided Nov 20: they could contain health details). Kaitlyn reads them in the contact record.
+8. Click **+**, choose **Internal Notification** again for the text alert (add this only once SMS registration, T-005, is approved):
    - **Type of notification:** SMS
    - **To user type:** Particular User
    - **Select users:** Kaitlyn McMurry

@@ -13,3 +13,8 @@ Confirm for the test contact: tag present, opportunity in "New inquiry", workflo
 
 ## Done when
 All four checks pass: tag, pipeline entry, alert received, customer email (if built) with no answers repeated.
+
+## Dev notes (2026-11-23)
+- No change yet: still 0 submissions on the new form (checked 2026-11-23).
+- Dev can verify by API after the test: submission, contact, tag, opportunity. The alert to Kaitlyn and the customer email can't be seen by API without opening all conversations (see T-006); Kash checks the kashif@floshealth.com inbox and asks Kaitlyn.
+- Check the "Alert - Inquiry Automation" clash in T-002 before the test, or Kaitlyn may get an extra alert.

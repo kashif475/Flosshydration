@@ -51,3 +51,27 @@ IV Hydration Event Form fields (checked 2026-11-17): first name, last name, phon
 
 - Location ID: `hPqWvWwFMOH0laKe4Aku` (Flos, Scotts Valley, America/Los_Angeles)
 - Existing Hydration workflow: "Appointment Confirmation + Reminder - Flos Hydration" (published). Check what it sends before adding reminders, to avoid duplicates.
+
+## Minimum API token scopes (T-006, drafted 2026-11-23)
+
+What Claude's API work on this project actually uses. Create a new Private Integration with only these, test, then delete the old token.
+
+| Scope | Used for |
+| --- | --- |
+| `locations.readonly` | Read the location (agency ID, time zone) |
+| `users.readonly` | Find Kaitlyn's user ID for schedules and alerts |
+| `calendars.readonly` | Read the van calendars and check open slots (`free-slots`) |
+| `calendars.write` | Update the van availability schedule (Saturday dates, hours changes) |
+| `contacts.readonly` | Check the test contact after form or booking tests |
+| `contacts.write` | Remove the test contact from a workflow (T-004), tag the test contact |
+| `opportunities.readonly` | Read pipelines and check test opportunities |
+| `locations/tags.readonly` | Check tags |
+| `locations/customFields.readonly` | Map form fields to merge tags |
+| `forms.readonly` | List forms and check test submissions |
+| `workflows.readonly` | List workflows and their draft/published status |
+
+Leave out: payments, products, invoices, orders, subscriptions, media, campaigns, social, blogs, and anything else not listed.
+
+Two trade-offs for Kash to decide:
+- `conversations.readonly` and `conversations/message.readonly` let Claude confirm the customer email after a test, but they also open every conversation in the account, including Flos Rx patients. Recommended: leave them out and check the test email in the kashif@floshealth.com inbox instead.
+- `contacts.readonly` can't be limited to Flos Hydration contacts; it covers every contact in the location. It is still needed for test checks. Claude only reads the test contact `w97LBxZFGnLv3HmWUYS5`.

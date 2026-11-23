@@ -1,6 +1,6 @@
 # T-006 Trim the GHL API token's permissions
 Owner: Kash (GHL UI), dev lists scopes | Priority: High (BAA exposure)
-Status: Ready
+Status: Scope list done; waiting on Kash to create the new token
 
 ## Why
 The current Private Integration token can read Flos Rx patient records and payments, which this project doesn't need.
@@ -10,3 +10,9 @@ List the smallest scopes the repo and tickets actually use (calendars read, cont
 
 ## Kash steps
 Create a new Private Integration with only those scopes, put it in .env (never in chat or code), confirm the dev's read-only checks still work, then delete the old token.
+
+## Dev notes (2026-11-23)
+- Minimum scope list written in docs/gohighlevel.md ("Minimum API token scopes"): 11 scopes, with the reason for each.
+- Decision for Kash: leave out the conversations scopes (recommended). They would let dev confirm test emails but open every conversation, including Flos Rx patients.
+- Note: contacts.readonly can't be limited to Hydration contacts. Dev only reads the test contact.
+- Next: Kash creates the new Private Integration, puts the token in .env as GHL_TOKEN, tells dev to re-run the read-only checks, then deletes the old token.

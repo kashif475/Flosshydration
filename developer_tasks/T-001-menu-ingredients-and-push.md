@@ -1,6 +1,6 @@
 # T-001 Menu ingredients and push the menu/schedule changes
 Owner: Dev, then Kash approves the push | Priority: High | SOW 2.1 "Full service menu with names, descriptions and prices as approved by Flos"
-Status: In review (built 2026-11-23; screenshots in qa/screenshots-2026-11-23; waiting for Kash to say "commit and push")
+Status: Done (pushed 2026-11-23 in commit df94b36; staging verified: NAD+ infusion $520, ingredient toggles, new schedule line, reconfirm note gone)
 
 ## Context
 The menu and schedule copy are already updated locally (not on staging). Staging still shows NAD+ at $700.
