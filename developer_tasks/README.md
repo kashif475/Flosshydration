@@ -6,7 +6,7 @@ Written by the project manager (Claude, claude.ai project "flosshealth") on 2026
 - Do NOT commit or push unless Kash explicitly says so. Commits are authored as kashif475 <kashif@floshealth.com>, no Co-Authored-By or Claude trailer lines.
 - Stay inside SOW-FLOS-001 (sections 2.1 and 2.2). If a task looks like extra work, stop and ask.
 - Never read or print .env. Use GHL_TOKEN and GHL_LOCATION_ID from the environment only, never VITE_.
-- GoHighLevel: read-only API calls unless a ticket says otherwise. Workflows and forms are built by Kash in the GHL UI (Workflows API not enabled). Log every live GHL change, with its rollback, in docs/ghl-change-log.md.
+- GoHighLevel: read-only API calls unless a ticket says otherwise. Forms are built by Kash in the GHL UI (no API). Workflows: HighLevel enabled the Workflows API on 2026-11-23, so dev builds them as drafts by API; publishing stays with Kash after Kaitlyn approves. Log every live GHL change, with its rollback, in docs/ghl-change-log.md.
 - Never submit test forms or bookings without asking Kash (they send real emails and texts).
 - No em dashes in any copy, comments or docs.
 - Before calling a ticket done: pnpm check, pnpm build, screenshots at 1440px and 390px.
@@ -27,11 +27,11 @@ Written by the project manager (Claude, claude.ai project "flosshealth") on 2026
 | ID | Title | Owner | Priority | Status |
 | --- | --- | --- | --- | --- |
 | T-001 | Menu ingredients and push the menu/schedule changes | Dev, then Kash pushes | High | Done (df94b36) |
-| T-002 | Inquiry alert workflow (build in GHL UI, dev verifies) | Kash builds, dev verifies | High | Waiting on Kash: check existing "Alert - Inquiry Automation" trigger, then build |
-| T-003 | Inquiry form: Organization required, end-to-end test | Kash, dev verifies | High | Ready |
-| T-004 | Clean the draft van booking workflow before publishing | Dev investigates, Kash fixes | High | Partly done: original verified; enrollments and steps need Kash (no Workflows API) |
+| T-002 | Inquiry alert workflow (build in GHL UI, dev verifies) | Kash builds, dev verifies | High | Built by API as draft (760c18c2); waiting on T-003 test |
+| T-003 | Inquiry form: Organization required, end-to-end test | Kash, dev verifies | High | Ready: Kash makes fields required, then test |
+| T-004 | Clean the draft van booking workflow before publishing | Dev investigates, Kash fixes | High | Fixed by API (draft v8) + NAD+ tag draft; waiting on intake link and Kaitlyn's approval |
 | T-005 | SMS registration (A2P 10DLC) | Kash | High | Ready, start today |
-| T-006 | Trim the GHL API token's permissions | Kash, dev lists scopes | High | Scopes listed; Kash creates new token |
+| T-006 | Trim the GHL API token's permissions | Kash, dev lists scopes | High | Scopes listed (now incl. workflows.write/logs); Kash creates new token |
 | T-007 | DNS plan for floshydration.com (prepare only) | Dev | High | Plan drafted; Kash review, then Kaitlyn OK |
 | T-008 | GA4: create property and wire it up | Kash creates, dev wires | Medium | Ready |
 | T-009 | Consult form rebuild in GHL (SOW 2.2, due early Dec) | Dev specs, Kash builds | Medium | Blocked: needs Gravity Forms export |

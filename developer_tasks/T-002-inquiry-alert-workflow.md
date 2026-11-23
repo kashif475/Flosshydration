@@ -25,3 +25,10 @@ Built, verified, logged. Test happens in T-003.
 - Build guide updated to this spec (docs/ghl-build-guide.md Task 3): the free-text notes line is removed from Kaitlyn's alert; the SMS alert step is marked to add only after A2P approval (T-005); First name, Last name and Organization marked required before building.
 - Possible clash found: Flos already has a **published** workflow "Alert - Inquiry Automation" (fa6cd88a-c4ff-4b34-9fc0-3b1ae9f11afa, v11). The API can't read its trigger (Workflows API not enabled). If it triggers on any form, it would also fire for the new inquiry form. Kash: open it (don't edit) and check its trigger before testing.
 - The workflow does not exist yet (checked by API). Waiting on Kash to build it. Dev will then confirm it exists and is a draft; trigger and steps can't be verified by API.
+
+## Dev notes (2026-11-23, workflows by API)
+- HighLevel enabled the Workflows API for Flos on 2026-11-23, so dev built it by API: draft "Flos Hydration - Business Inquiry Alert" `760c18c2-2a88-4b3b-a0c4-982c71c4fd14` (change log row 21).
+- Steps: Form Submitted (only form jfqKBPuYcoXjSDDQDull) > tag flos-hydration-business-inquiry > opportunity in Business & Mobile, "New inquiry", open, "{{contact.company_name}} - event inquiry" > email alert to Kaitlyn (name, organization, phone, email, event type, location, date, guests, contact link; no notes) > plain reply email to the customer from info@floshealth.com. Re-entry on.
+- Verified: passed GHL's validate check, created as draft, read back and matches. Earlier concern cleared: "Alert - Inquiry Automation" triggers only on the tag "non-accelerated", so it won't fire for this form.
+- Not built: SMS alert to Kaitlyn (add after A2P, T-005).
+- Not tested yet: no form has been submitted. Test is T-003. Kash: open the draft in the builder once to confirm it displays correctly (it was created by API).

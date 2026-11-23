@@ -16,3 +16,6 @@ Create a new Private Integration with only those scopes, put it in .env (never i
 - Decision for Kash: leave out the conversations scopes (recommended). They would let dev confirm test emails but open every conversation, including Flos Rx patients.
 - Note: contacts.readonly can't be limited to Hydration contacts. Dev only reads the test contact.
 - Next: Kash creates the new Private Integration, puts the token in .env as GHL_TOKEN, tells dev to re-run the read-only checks, then deletes the old token.
+
+## Dev notes (2026-11-23, workflows by API)
+- Scope list updated in docs/gohighlevel.md: add workflows.write and workflows.logs (needed now that workflows are built by API) and calendars/events.readonly. Leave out workflows.publish and workflows.delete.

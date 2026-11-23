@@ -68,9 +68,12 @@ What Claude's API work on this project actually uses. Create a new Private Integ
 | `locations/tags.readonly` | Check tags |
 | `locations/customFields.readonly` | Map form fields to merge tags |
 | `forms.readonly` | List forms and check test submissions |
-| `workflows.readonly` | List workflows and their draft/published status |
+| `workflows.readonly` | List workflows, read definitions and step types |
+| `workflows.write` | Create and edit draft workflows, run the validate check (enabled 2026-11-23) |
+| `workflows.logs` | Read run history to check tests and enrollments |
+| `calendars/events.readonly` | Read the van calendars' built-in notifications |
 
-Leave out: payments, products, invoices, orders, subscriptions, media, campaigns, social, blogs, and anything else not listed.
+Not needed: `workflows.publish` (Kash publishes in the UI after Kaitlyn approves) and `workflows.delete`. Leave out: payments, products, invoices, orders, subscriptions, media, campaigns, social, blogs, and anything else not listed.
 
 Two trade-offs for Kash to decide:
 - `conversations.readonly` and `conversations/message.readonly` let Claude confirm the customer email after a test, but they also open every conversation in the account, including Flos Rx patients. Recommended: leave them out and check the test email in the kashif@floshealth.com inbox instead.

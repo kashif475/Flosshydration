@@ -105,7 +105,9 @@ Click **Save**. Tell Claude "task 2 done". The form ID is `ZJkksYo8O4jlXE0UfBgA`
 
 ---
 
-## Task 3: Build the inquiry alert (about 20 minutes)
+## Task 3: Build the inquiry alert (built by API 2026-11-23, change log row 21)
+
+Built as draft `760c18c2-2a88-4b3b-a0c4-982c71c4fd14` to the spec below. Kash only needs to do the "Before you start" form change and glance at it in the builder. The click-by-click steps are kept for reference.
 
 This has to be built in the GHL workflow builder, because the Workflows API is not enabled for this sub-account. Everything the workflow points to already exists.
 
