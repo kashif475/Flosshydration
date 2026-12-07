@@ -72,22 +72,16 @@ Key files:
 - **API token:** GHL sub-account, Settings, Private Integrations (enable under Settings, Labs if hidden). Created 2026-11-17 and verified read-only (location, contacts, pipelines, tags, custom fields, calendars, forms, workflows all return 200). It currently has far more scopes than needed, including payments and read access to Flos Rx patient records; trim to contacts, opportunities, pipelines, custom fields, tags (read/write) and calendars, locations, forms (read). Location ID: `hPqWvWwFMOH0laKe4Aku`.
 - All calendar and widget IDs are in `docs/gohighlevel.md`.
 
-## Status (as of 2026-11-17)
+## Status (as of 2026-12-04)
 
-Done:
-- Source in GitHub, Netlify config, live on staging (Netlify free plan, deploys on every push to `main`)
-- Calendar embed: payment permission, GHL auto-resize script, visitor-facing copy; double card removed and height fixed so the widget isn't cut off
-- "Contact" added to the top navigation
-- Contact section embeds the GHL "IV Hydration Event Form"; the prototype React form is gone
-- GHL Private Integration token created and verified read-only; `.env.example` added (`.env` stays local)
-- End-to-end test on 2026-11-17 (contact "test kashif"): form to GHL works and the customer gets an email, but no team alert fires and the email repeats health answers. Details in `docs/action-items.md`
-- New GHL van calendars (60 min and NAD+ 2 hours, Mon/Wed/Fri/Sat 9-12 and 5-8 Pacific, one chair), two Hydration pipelines and tags created 2026-11-17; the website books through the van calendars. See `docs/ghl-change-log.md`
+The live picture is in `developer_tasks/README.md` (ticket table) and `developer_tasks/NEXT.md`. Latest results: `docs/test-report-2026-12-03.md`. Every GHL change: `docs/ghl-change-log.md`.
 
-Next up:
-1. Waiting on Kaitlyn's answers (provider, hours, alerts, booking messages, intake forms, business form, old calendar, texts). Draft email sent by Kash
-2. Edit the GHL form for the website (or copy it): replace the July event banner, add an individual vs. business choice, fill in the consent wording, then confirm the embed ID
-3. After Kaitlyn replies: business/mobile inquiry form (contact details only) and its alert workflow; copy the existing "Appointment Confirmation + Reminder - Flos Hydration" workflow for the van calendars (2-hour reminder, intake and consent link); intake and consent forms
-4. Items waiting on Flos: final domain, menu prices (NAD+ is $700 on the site vs $520 in Hive's plan; several names differ), offers, legal pages, clinical review. See `docs/action-items.md`
+- Staging site live with Kaitlyn's menu, two van calendars (IV 60 min, NAD+ 2 hours), the business inquiry form, legal placeholders and launch basics.
+- End-to-end test on 2026-12-03/04 passed for the inquiry alert and the van booking messages, including the 2-hour reminder (test contact only). Texts were delivered from the toll-free number.
+- Kash kept the three Hydration workflows **published** after the test (inquiry alert, van booking messages, NAD+ tag). The booking messages still contain "[INTAKE LINK TO BE ADDED]" until the intake form exists (T-012).
+- Intake form: 19 custom fields created by API; Kash builds the form; waiting on Flos's "Section 2" and consent wording.
+- Open: inquiry form thank-you message is GHL's default; calendar description still says "Mon, Wed, Fri, Sat"; tracking audit and conversion plan in `docs/tracking-audit.md` (remove the visit type from analytics events before GA4).
+- Launch: target Dec 18 if legal wording, photos and DNS approval arrive by Dec 14.
 
 ## Local dev in Docker
 

@@ -1,5 +1,7 @@
 # Developer tasks (tickets)
 
+**Start here: [NEXT.md](NEXT.md) lists who does what next (Kash vs developer), in priority order.** Latest test results: [docs/test-report-2026-12-03.md](../docs/test-report-2026-12-03.md).
+
 Written by the project manager (Claude, claude.ai project "flosshealth") on 2026-11-23. The developer (Claude Code) updates each ticket's Status line and adds dated "Dev notes"; read those for where things stand. One file per ticket. Work them in priority order unless Kash says otherwise.
 
 ## Rules for every ticket
@@ -27,19 +29,19 @@ Written by the project manager (Claude, claude.ai project "flosshealth") on 2026
 | ID | Title | Owner | Priority | Status |
 | --- | --- | --- | --- | --- |
 | T-001 | Menu ingredients and push the menu/schedule changes | Dev, then Kash pushes | High | Done (df94b36) |
-| T-002 | Inquiry alert workflow (build in GHL UI, dev verifies) | Kash builds, dev verifies | High | Built by API as draft (760c18c2); waiting on T-003 test |
-| T-003 | Inquiry form: Organization required, end-to-end test | Kash, dev verifies | High | Ready: Kash makes fields required, then test |
-| T-004 | Clean the draft van booking workflow before publishing | Dev investigates, Kash fixes | High | Fixed by API (draft v8) + NAD+ tag draft; waiting on intake link and Kaitlyn's approval |
-| T-005 | SMS registration (A2P 10DLC) | Kash | High | Likely done: toll-free number already texting; Kash confirms in Trust Center |
-| T-006 | Trim the GHL API token's permissions | Kash, dev lists scopes | High | Scopes listed (now incl. workflows.write/logs); Kash creates new token |
+| T-002 | Inquiry alert workflow (build in GHL UI, dev verifies) | Kash builds, dev verifies | High | Verified end to end Dec 3; published (Kash) |
+| T-003 | Inquiry form: Organization required, end-to-end test | Kash, dev verifies | High | Test passed Dec 3; Kash fixes thank-you message |
+| T-004 | Clean the draft van booking workflow before publishing | Dev investigates, Kash fixes | High | Fully tested incl. reminders; published (Kash); needs intake link and Kaitlyn's OK on wording |
+| T-005 | SMS registration (toll-free verification) | Kash | High | Done (verified; test SMS delivered) |
+| T-006 | Trim the GHL API token's permissions | Kash, dev lists scopes | High | Done (per Kash) |
 | T-007 | DNS plan for floshydration.com (prepare only) | Dev | High | Plan drafted; Kash review, then Kaitlyn OK |
-| T-008 | GA4: create property and wire it up | Kash creates, dev wires | Medium | Ready |
+| T-008 | GA4: create property and wire it up | Kash creates, dev wires | Medium | Ready; remove visit type from events first (docs/tracking-audit.md) |
 | T-009 | Consult form rebuild in GHL (SOW 2.2, due early Dec) | Dev specs, Kash builds | Medium | Blocked: needs Gravity Forms export |
 | T-010 | Google Workspace seat report | Kash pulls, dev formats | Medium | Ready |
 | T-011 | Legal pages: drop in Flos's wording | Dev | Medium | Blocked: attorney wording |
-| T-012 | Intake and consent form in GHL | Dev specs, Kash builds | Medium | Blocked: Kaitlyn's questions |
+| T-012 | Intake and consent form in GHL | Dev specs, Kash builds | Medium | Form built 2026-12-08 (`ZJkksYo8O4jlXE0UfBgA`); tested 2026-12-08; Dr. Khan review next; waiting on Section 2 and consent |
 | T-013 | Stripe setup | Kash with Kaitlyn, dev assists | Medium | Blocked: call with Kaitlyn |
 | T-014 | RingCentral line inventory and cut plan | Kash, dev drafts plan | Low | Blocked: line reassigned to Kash |
 | T-015 | Dropbox to Google Drive map, and tool register | Dev drafts, Kash fills | Low | Register drafted; Dropbox needs folder list |
-| T-016 | Real-device testing | Kash, dev fixes | Medium | Ready for Kash; automated checks need Playwright OK |
+| T-016 | Real-device testing | Kash, dev fixes | Medium | Skipped (Kash's call; SOW 2.1 lists device testing) |
 | T-017 | Launch checklist (domain live, badge, links, invoice) | Dev | Low | Later (target Dec 11) |

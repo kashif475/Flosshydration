@@ -1,6 +1,6 @@
 # T-002 Inquiry alert workflow
 Owner: Kash builds in the GHL UI, dev verifies via API | Priority: High | SOW 2.1 "A separate inquiry path ... with its own pipeline and tags" and "pipelines and automations"
-Status: Waiting on Kash (guide updated; check the existing "Alert - Inquiry Automation" trigger, then build)
+Status: Verified end to end (2026-12-03); back to draft until Kaitlyn approves
 
 ## Why
 The business inquiry form is live on staging but nothing happens after a submission. Nobody is alerted.
@@ -32,3 +32,7 @@ Built, verified, logged. Test happens in T-003.
 - Verified: passed GHL's validate check, created as draft, read back and matches. Earlier concern cleared: "Alert - Inquiry Automation" triggers only on the tag "non-accelerated", so it won't fire for this form.
 - Not built: SMS alert to Kaitlyn (add after A2P, T-005).
 - Not tested yet: no form has been submitted. Test is T-003. Kash: open the draft in the builder once to confirm it displays correctly (it was created by API).
+
+## Dev notes (2026-12-03, end-to-end test)
+- Kash published 760c18c2 for the test; one submission on staging as the test contact. All 4 steps succeeded: tag, opportunity in Business & Mobile at New inquiry, email alert to Kaitlyn, customer email. Details: docs/test-report-2026-12-03.md.
+- Next: Kaitlyn confirms she got the alert; Kash sets it back to Draft until she approves, then publishes for good.

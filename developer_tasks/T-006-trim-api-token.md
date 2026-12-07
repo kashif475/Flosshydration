@@ -1,6 +1,6 @@
 # T-006 Trim the GHL API token's permissions
 Owner: Kash (GHL UI), dev lists scopes | Priority: High (BAA exposure)
-Status: Scope list done; waiting on Kash to create the new token
+Status: Done (2026-12-05), per Kash
 
 ## Why
 The current Private Integration token can read Flos Rx patient records and payments, which this project doesn't need.
@@ -19,3 +19,6 @@ Create a new Private Integration with only those scopes, put it in .env (never i
 
 ## Dev notes (2026-11-23, workflows by API)
 - Scope list updated in docs/gohighlevel.md: add workflows.write and workflows.logs (needed now that workflows are built by API) and calendars/events.readonly. Leave out workflows.publish and workflows.delete.
+
+## Dev notes (2026-12-05)
+- Kash says the token work is done. A smaller token isn't a SOW deliverable (it was security hygiene). Closed.

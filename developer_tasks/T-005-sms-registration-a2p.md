@@ -1,6 +1,6 @@
 # T-005 SMS registration (A2P 10DLC)
 Owner: Kash | Priority: High (longest outside wait) | Needed for SOW 2.1 SMS reminders
-Status: Likely already done (toll-free number sending texts); Kash confirms verification status in the UI
+Status: Done (2026-12-05): Kash confirmed texting is verified; test SMS delivered Dec 3 and Dec 4
 
 ## Steps
 1. GHL > Settings > Phone Numbers > Trust Center (or A2P wizard): check current status.
@@ -17,3 +17,9 @@ Note the status and date in docs/action-items.md. If approval won't land by Dec 
 - Not verified: actual carrier delivery. Checking delivery status means opening customer conversations (Flos Rx patients), which dev did not do. Kash: Settings > Phone Numbers (Trust Center) > confirm the toll-free verification status says Verified (2 minutes). If it does, this ticket is done.
 - Two things to note for Kaitlyn: (1) this number forwards calls to +1 (562) 837-2753; confirm whose phone that is. (2) The website shows 1-844-967-FLOS (a different number), so customers who reply to a text reach 844-256-3567 in GHL, not the website number. Fine, but the team should know.
 - Our only failed texts so far were to the test contact's Pakistan number (+92), which US toll-free numbers can't text. Test with a US number.
+
+## Dev notes (2026-12-03)
+- The van booking test sent a confirmation SMS from the toll-free number to a US mobile; status delivered and received by Kash.
+
+## Dev notes (2026-12-05)
+- Kash confirmed verification. Closed.
